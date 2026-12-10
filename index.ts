@@ -60,7 +60,7 @@ class MCPClient {
                 args: [serverScriptPath],
             });
             await this.mcp.connect(this.transport);
-
+            console.log("Transport connected");
             const toolsResult = await this.mcp.listTools();
             console.log("Tools result: ", toolsResult);
             this.tools = toolsResult.tools.map((tool) => {
